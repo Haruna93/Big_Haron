@@ -1,0 +1,206 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2; /* Ash background */
+    color: #000;
+    line-height: 1.6;
+}
+
+/* Header styling */
+header {
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation links */
+nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect for navigation */
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero section */
+.hero {
+    background-color: #fff;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Buttons container */
+.buttons {
+    margin-top: 20px;
+}
+
+/* Button styling */
+.btn {
+    display: inline-block;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    margin: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.btn:hover {
+    background-color: #555;
+}
+
+/* Overview section */
+.overview {
+    padding: 30px;
+    background-color: #e6e6e6;
+    text-align: center;
+}
+
+/* Footer styling */
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Responsive Images */
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Hero and Overview Content */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.hero-content, .overview-content {
+    flex: 1;
+}
+
+.hero-image, .overview-image {
+    flex: 1;
+    text-align: center;
+}
+
+/* History Page Styles */
+.history-section {
+    padding: 2rem;
+}
+
+.history-item {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.history-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.history-content {
+    flex: 2;
+}
+
+.history-image {
+    flex: 1;
+    text-align: center;
+}
+
+/* Importance Page Styles */
+.importance-grid {
+    padding: 2rem;
+}
+
+.importance-item {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.importance-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.importance-content {
+    flex: 2;
+}
+
+.importance-image {
+    flex: 1;
+    text-align: center;
+}
+
+/* Challenges Page Styles */
+.challenges-grid {
+    padding: 2rem;
+}
+
+.challenge-item {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.challenge-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.challenge-content {
+    flex: 2;
+}
+
+.challenge-image {
+    flex: 1;
+    text-align: center;
+}
+
+.challenge-item h3 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero,
+    .overview,
+    .history-item,
+    .history-item.reverse,
+    .importance-item,
+    .importance-item.reverse,
+    .challenge-item,
+    .challenge-item.reverse {
+        flex-direction: column;
+    }
+    
+    .hero,
+    .overview {
+        padding: 1rem;
+    }
+}
